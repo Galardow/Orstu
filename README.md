@@ -25,3 +25,5 @@ Saya dan teman kelompok saya merancang sistem untuk orang yang gemar berfoto stu
 6. UI
 
     ![Screenshot](image/ui.png)
+
+Untuk melihat versi lengkap, dapat mengunduh file yang sudah saya lampirkan di repository ini.
